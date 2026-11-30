@@ -1,0 +1,65 @@
+close_month,rule,ref_id,wo_id,dept,amount,detail
+2025-12,R1,C037719,WO006061,Fire Rescue,656.4,PARTS dated 2025-12-22 never extracted
+2025-12,R1,C037720,WO006062,Libraries,435.6,PARTS dated 2025-12-21 never extracted
+2025-12,R1,C037721,WO006063,Water & Sewer,2061.5,PARTS dated 2025-12-24 never extracted
+2025-12,R1,C037722,WO006064,Parks,376.8,PARTS dated 2025-12-18 never extracted
+2025-12,R1,C037723,WO006065,Transit,356.85,PARTS dated 2025-12-01 never extracted
+2025-12,R1,C037724,WO006066,Police,483.75,PARTS dated 2025-12-24 never extracted
+2025-12,R1,C037725,WO006067,Water & Sewer,23.38,LABOR dated 2025-12-16 never extracted
+2025-12,R1,C037726,WO006068,Fire Rescue,325.2,PARTS dated 2025-12-20 never extracted
+2025-12,R1,C037727,WO006069,Water & Sewer,70.13,LABOR dated 2025-12-09 never extracted
+2025-12,R1,C037728,WO006070,Fire Rescue,216.8,PARTS dated 2025-12-21 never extracted
+2025-12,R1,C037729,WO006071,Libraries,93.5,LABOR dated 2025-12-15 never extracted
+2025-12,R1,C037730,WO006072,Water & Sewer,57.75,LABOR dated 2025-12-04 never extracted
+2025-12,R1,C037731,WO006073,Transit,231.0,LABOR dated 2025-12-30 never extracted
+2025-12,R1,C037732,WO006074,Police,483.75,PARTS dated 2025-12-18 never extracted
+2025-12,R1,C037733,WO006075,Police,162.6,PARTS dated 2025-12-08 never extracted
+2025-12,R2,C037734,WO006076,Libraries,154.0,"dated 2025-11-27, extracted in 2025-12 run"
+2025-12,R2,C037735,WO006077,Libraries,374.0,"dated 2025-11-25, extracted in 2025-12 run"
+2025-12,R2,C037736,WO006078,Police,204.6,"dated 2025-11-28, extracted in 2025-12 run"
+2025-12,R2,C037737,WO006079,Fire Rescue,38.5,"dated 2025-11-25, extracted in 2025-12 run"
+2025-12,R2,C037738,WO006080,Transit,93.5,"dated 2025-11-26, extracted in 2025-12 run"
+2025-12,R2,C037739,WO006081,Transit,93.5,"dated 2025-11-30, extracted in 2025-12 run"
+2025-12,R2,C037740,WO006082,Parks,70.13,"dated 2025-11-26, extracted in 2025-12 run"
+2025-12,R2,C037741,WO006083,Libraries,23.38,"dated 2025-11-26, extracted in 2025-12 run"
+2025-12,R3,C037742,WO006084,Fire Rescue,824.6,"dated 2026-01-06, extracted in 2025-12 run"
+2025-12,R3,C037743,WO006085,Libraries,363.0,"dated 2026-01-05, extracted in 2025-12 run"
+2025-12,R3,C037744,WO006086,Parks,387.0,"dated 2026-01-06, extracted in 2025-12 run"
+2025-12,R3,C037745,WO006087,Water & Sewer,824.6,"dated 2026-01-04, extracted in 2025-12 run"
+2025-12,R4,C037746,WO006088,Fire Rescue,41.2,"billed 41.20, expected 23.38 (0.5 h x TEC 46.75)"
+2025-12,R4,C037747,WO006089,Fire Rescue,187.0,"billed 187.00, expected 272.80 (4.0 h x PM 68.2)"
+2025-12,R4,C037748,WO006090,Fire Rescue,93.5,"billed 93.50, expected 77.00 (2.0 h x CST 38.5)"
+2025-12,R4,C037749,WO006091,Police,93.5,"billed 93.50, expected 77.00 (2.0 h x CST 38.5)"
+2025-12,R4,C037750,WO006092,Police,68.2,"billed 68.20, expected 38.50 (1.0 h x CST 38.5)"
+2025-12,R4,C037751,WO006093,Police,659.2,"billed 659.20, expected 545.60 (8.0 h x PM 68.2)"
+2025-12,R5,C037752,WO006094,Water & Sewer,47.27,"billed 47.27, expected 41.10"
+2025-12,R5,C037753,WO006095,Fire Rescue,7.88,"billed 7.88, expected 6.85"
+2025-12,R5,C037754,WO006096,Police,896.31,"billed 896.31, expected 779.40"
+2025-12,R5,C037755,WO006097,Libraries,47.27,"billed 47.27, expected 41.10"
+2025-12,R6,C037756,WO006098,Police,38.5,labor on non-billable task posted as billable
+2025-12,R6,C037757,WO006099,Libraries,140.25,labor on non-billable task posted as billable
+2025-12,R6,C037758,WO006100,Fire Rescue,93.5,labor on non-billable task posted as billable
+2025-12,R6,C037759,WO006101,Parks,46.75,labor on billable task posted as non-billable
+2025-12,R6,C037760,WO006102,Parks,46.75,labor on billable task posted as non-billable
+2025-12,R6,C037761,WO006103,Parks,659.2,engineering charge on non-billable task
+2025-12,R6,C037762,WO006104,Police,659.2,engineering charge on non-billable task
+2025-12,R6,C037763,WO006105,Parks,659.2,engineering charge on non-billable task
+2025-12,R6,C037764,WO006106,Parks,123.6,engineering charge on non-billable task
+2025-12,R6,C037765,WO006107,Libraries,164.8,engineering charge on non-billable task
+2025-12,R6,C037766,WO006108,Parks,164.8,engineering charge on non-billable task
+2025-12,R6,C037767,WO006109,Water & Sewer,82.4,engineering charge on non-billable task
+2025-12,R6,C037768,WO006110,Libraries,123.6,engineering charge on non-billable task
+2025-12,R6,C037769,WO006111,Police,41.2,engineering charge on non-billable task
+2025-12,R6,C037770,WO006112,Libraries,659.2,engineering charge on non-billable task
+2025-12,R7,C037771,WO006113,Police,346.5,overtime extracted without supervisor approval
+2025-12,R7,C037772,WO006114,Libraries,115.5,overtime extracted without supervisor approval
+2025-12,R7,C037773,WO006115,Police,70.13,overtime on non-billable task
+2025-12,R7,C037774,WO006116,Police,77.0,"billed 77.00, expected 1.5x = 115.50"
+2025-12,R8,C034466,WO005507,Fire Rescue,779.4,extracted 2 times
+2025-12,R8,C034820,WO005563,Libraries,85.6,extracted 2 times
+2025-12,R8,C037525,WO005980,Transit,290.25,extracted 2 times
+2025-12,R9,C037775,WO005599,Water & Sewer,-136.4,reversal -136.40 vs original 272.80
+2025-12,R9,C037776,WO005629,Libraries,-140.25,reversal -140.25 vs original 280.50
+2025-12,R9,C037777,WO005985,Transit,-272.8,"reverses C999999, which does not exist"
+2025-12,R10,C900000,,Fire Rescue,230.0,extracted line L037706 has no matching charge
+2025-12,R10,C900001,,Transit,305.0,extracted line L037707 has no matching charge
