@@ -1,0 +1,9 @@
+close_month,rule,ref_id,wo_id,dept,amount,detail
+2025-10,R1,C037705,WO006047,Transit,389.7,PARTS dated 2025-10-31 never extracted
+2025-10,R1,C037706,WO006048,Fire Rescue,23.38,LABOR dated 2025-10-06 never extracted
+2025-10,R1,C037707,WO006049,Transit,475.8,PARTS dated 2025-10-16 never extracted
+2025-10,R1,C037708,WO006050,Water & Sewer,193.5,PARTS dated 2025-10-18 never extracted
+2025-10,R1,C037709,WO006051,Parks,820.5,PARTS dated 2025-10-31 never extracted
+2025-10,R1,C037710,WO006052,Parks,41.1,PARTS dated 2025-10-19 never extracted
+2025-10,R1,C037711,WO006053,Fire Rescue,280.5,LABOR dated 2025-10-27 never extracted
+2025-10,R11,Transit/billable,,Transit,1250.0,"extracted 103198.88, posted 101948.88"

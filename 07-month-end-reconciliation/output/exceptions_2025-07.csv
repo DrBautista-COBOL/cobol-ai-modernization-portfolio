@@ -1,0 +1,6 @@
+close_month,rule,ref_id,wo_id,dept,amount,detail
+2025-07,R1,C037691,WO006033,Libraries,23.38,LABOR dated 2025-07-18 never extracted
+2025-07,R1,C037692,WO006034,Transit,1130.4,PARTS dated 2025-07-17 never extracted
+2025-07,R1,C037693,WO006035,Police,984.6,PARTS dated 2025-07-28 never extracted
+2025-07,R1,C037694,WO006036,Transit,77.0,LABOR dated 2025-07-11 never extracted
+2025-07,R1,C037695,WO006037,Libraries,1236.9,PARTS dated 2025-07-08 never extracted

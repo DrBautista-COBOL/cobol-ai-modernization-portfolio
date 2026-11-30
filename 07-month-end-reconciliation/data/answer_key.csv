@@ -1,0 +1,126 @@
+rule,close_month,ref_id,note
+R1,2025-01,C037659,charge never picked/extracted
+R1,2025-01,C037660,charge never picked/extracted
+R1,2025-01,C037661,charge never picked/extracted
+R1,2025-01,C037662,charge never picked/extracted
+R1,2025-01,C037663,charge never picked/extracted
+R1,2025-01,C037664,charge never picked/extracted
+R1,2025-02,C037665,charge never picked/extracted
+R1,2025-02,C037666,charge never picked/extracted
+R1,2025-02,C037667,charge never picked/extracted
+R1,2025-02,C037668,charge never picked/extracted
+R1,2025-03,C037669,charge never picked/extracted
+R1,2025-03,C037670,charge never picked/extracted
+R1,2025-03,C037671,charge never picked/extracted
+R1,2025-04,C037672,charge never picked/extracted
+R1,2025-04,C037673,charge never picked/extracted
+R1,2025-04,C037674,charge never picked/extracted
+R1,2025-04,C037675,charge never picked/extracted
+R1,2025-04,C037676,charge never picked/extracted
+R1,2025-04,C037677,charge never picked/extracted
+R1,2025-05,C037678,charge never picked/extracted
+R1,2025-05,C037679,charge never picked/extracted
+R1,2025-05,C037680,charge never picked/extracted
+R1,2025-05,C037681,charge never picked/extracted
+R1,2025-05,C037682,charge never picked/extracted
+R1,2025-05,C037683,charge never picked/extracted
+R1,2025-05,C037684,charge never picked/extracted
+R1,2025-06,C037685,charge never picked/extracted
+R1,2025-06,C037686,charge never picked/extracted
+R1,2025-06,C037687,charge never picked/extracted
+R1,2025-06,C037688,charge never picked/extracted
+R1,2025-06,C037689,charge never picked/extracted
+R1,2025-06,C037690,charge never picked/extracted
+R1,2025-07,C037691,charge never picked/extracted
+R1,2025-07,C037692,charge never picked/extracted
+R1,2025-07,C037693,charge never picked/extracted
+R1,2025-07,C037694,charge never picked/extracted
+R1,2025-07,C037695,charge never picked/extracted
+R1,2025-08,C037696,charge never picked/extracted
+R1,2025-08,C037697,charge never picked/extracted
+R1,2025-08,C037698,charge never picked/extracted
+R1,2025-09,C037699,charge never picked/extracted
+R1,2025-09,C037700,charge never picked/extracted
+R1,2025-09,C037701,charge never picked/extracted
+R1,2025-09,C037702,charge never picked/extracted
+R1,2025-09,C037703,charge never picked/extracted
+R1,2025-09,C037704,charge never picked/extracted
+R1,2025-10,C037705,charge never picked/extracted
+R1,2025-10,C037706,charge never picked/extracted
+R1,2025-10,C037707,charge never picked/extracted
+R1,2025-10,C037708,charge never picked/extracted
+R1,2025-10,C037709,charge never picked/extracted
+R1,2025-10,C037710,charge never picked/extracted
+R1,2025-10,C037711,charge never picked/extracted
+R1,2025-11,C037712,charge never picked/extracted
+R1,2025-11,C037713,charge never picked/extracted
+R1,2025-11,C037714,charge never picked/extracted
+R1,2025-11,C037715,charge never picked/extracted
+R1,2025-11,C037716,charge never picked/extracted
+R1,2025-11,C037717,charge never picked/extracted
+R1,2025-11,C037718,charge never picked/extracted
+R1,2025-12,C037719,charge never picked/extracted
+R1,2025-12,C037720,charge never picked/extracted
+R1,2025-12,C037721,charge never picked/extracted
+R1,2025-12,C037722,charge never picked/extracted
+R1,2025-12,C037723,charge never picked/extracted
+R1,2025-12,C037724,charge never picked/extracted
+R1,2025-12,C037725,charge never picked/extracted
+R1,2025-12,C037726,charge never picked/extracted
+R1,2025-12,C037727,charge never picked/extracted
+R1,2025-12,C037728,charge never picked/extracted
+R1,2025-12,C037729,charge never picked/extracted
+R1,2025-12,C037730,charge never picked/extracted
+R1,2025-12,C037731,charge never picked/extracted
+R1,2025-12,C037732,charge never picked/extracted
+R1,2025-12,C037733,charge never picked/extracted
+R2,2025-12,C037734,November charge extracted in December run
+R2,2025-12,C037735,November charge extracted in December run
+R2,2025-12,C037736,November charge extracted in December run
+R2,2025-12,C037737,November charge extracted in December run
+R2,2025-12,C037738,November charge extracted in December run
+R2,2025-12,C037739,November charge extracted in December run
+R2,2025-12,C037740,November charge extracted in December run
+R2,2025-12,C037741,November charge extracted in December run
+R3,2025-12,C037742,January 2026 charge extracted in December run
+R3,2025-12,C037743,January 2026 charge extracted in December run
+R3,2025-12,C037744,January 2026 charge extracted in December run
+R3,2025-12,C037745,January 2026 charge extracted in December run
+R4,2025-12,C037746,billed at another classification's rate
+R4,2025-12,C037747,billed at another classification's rate
+R4,2025-12,C037748,billed at another classification's rate
+R4,2025-12,C037749,billed at another classification's rate
+R4,2025-12,C037750,billed at another classification's rate
+R4,2025-12,C037751,billed at another classification's rate
+R5,2025-12,C037752,parts amount differs from weighted-average price
+R5,2025-12,C037753,parts amount differs from weighted-average price
+R5,2025-12,C037754,parts amount differs from weighted-average price
+R5,2025-12,C037755,parts amount differs from weighted-average price
+R6,2025-12,C037756,labor on non-billable task posted as billable
+R6,2025-12,C037757,labor on non-billable task posted as billable
+R6,2025-12,C037758,labor on non-billable task posted as billable
+R6,2025-12,C037759,labor on billable task posted as non-billable
+R6,2025-12,C037760,labor on billable task posted as non-billable
+R6,2025-12,C037761,engineering charge on non-billable task
+R6,2025-12,C037762,engineering charge on non-billable task
+R6,2025-12,C037763,engineering charge on non-billable task
+R6,2025-12,C037764,engineering charge on non-billable task
+R6,2025-12,C037765,engineering charge on non-billable task
+R6,2025-12,C037766,engineering charge on non-billable task
+R6,2025-12,C037767,engineering charge on non-billable task
+R6,2025-12,C037768,engineering charge on non-billable task
+R6,2025-12,C037769,engineering charge on non-billable task
+R6,2025-12,C037770,engineering charge on non-billable task
+R7,2025-12,C037771,overtime extracted without supervisor approval
+R7,2025-12,C037772,overtime extracted without supervisor approval
+R7,2025-12,C037773,overtime on non-billable task
+R7,2025-12,C037774,overtime billed at 1.0x instead of 1.5x
+R8,2025-12,C034820,charge extracted twice
+R8,2025-12,C037525,charge extracted twice
+R8,2025-12,C034466,charge extracted twice
+R9,2025-12,C037775,reversal amount does not match original
+R9,2025-12,C037776,reversal amount does not match original
+R9,2025-12,C037777,reversal of a charge that does not exist
+R10,2025-12,C900000,extracted line with no matching charge
+R10,2025-12,C900001,extracted line with no matching charge
+R11,2025-10,Transit/billable,"posted total $1,250.00 lower than extracted charges"

@@ -1,0 +1,7 @@
+close_month,rule,ref_id,wo_id,dept,amount,detail
+2025-01,R1,C037659,WO006001,Transit,118.95,PARTS dated 2025-01-22 never extracted
+2025-01,R1,C037660,WO006002,Water & Sewer,145.2,PARTS dated 2025-01-15 never extracted
+2025-01,R1,C037661,WO006003,Transit,57.75,LABOR dated 2025-01-06 never extracted
+2025-01,R1,C037662,WO006004,Fire Rescue,187.0,LABOR dated 2025-01-16 never extracted
+2025-01,R1,C037663,WO006005,Water & Sewer,290.4,PARTS dated 2025-01-28 never extracted
+2025-01,R1,C037664,WO006006,Police,204.6,LABOR dated 2025-01-21 never extracted

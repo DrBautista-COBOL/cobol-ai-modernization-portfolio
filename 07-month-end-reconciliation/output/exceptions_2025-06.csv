@@ -1,0 +1,7 @@
+close_month,rule,ref_id,wo_id,dept,amount,detail
+2025-06,R1,C037685,WO006027,Police,6.85,PARTS dated 2025-06-27 never extracted
+2025-06,R1,C037686,WO006028,Water & Sewer,19.25,LABOR dated 2025-06-27 never extracted
+2025-06,R1,C037687,WO006029,Parks,387.0,PARTS dated 2025-06-16 never extracted
+2025-06,R1,C037688,WO006030,Fire Rescue,188.4,PARTS dated 2025-06-05 never extracted
+2025-06,R1,C037689,WO006031,Parks,280.5,LABOR dated 2025-06-12 never extracted
+2025-06,R1,C037690,WO006032,Police,188.4,PARTS dated 2025-06-14 never extracted
