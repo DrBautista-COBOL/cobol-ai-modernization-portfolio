@@ -1,7 +1,0 @@
-close_month,rule,ref_id,wo_id,dept,amount,detail
-2025-04,R1,C037672,WO006014,Fire Rescue,412.3,PARTS dated 2025-04-25 never extracted
-2025-04,R1,C037673,WO006015,Fire Rescue,34.25,PARTS dated 2025-04-28 never extracted
-2025-04,R1,C037674,WO006016,Police,6.85,PARTS dated 2025-04-20 never extracted
-2025-04,R1,C037675,WO006017,Parks,93.5,LABOR dated 2025-04-17 never extracted
-2025-04,R1,C037676,WO006018,Parks,68.2,LABOR dated 2025-04-03 never extracted
-2025-04,R1,C037677,WO006019,Transit,824.6,PARTS dated 2025-04-02 never extracted
